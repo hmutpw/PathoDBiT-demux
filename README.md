@@ -11,7 +11,8 @@ Patho-DBiT Read2 encodes the spatial barcode information in the following struct
 ```
 5'─[ PCR Primer (22bp) ][ UMI (10bp) ][ BarcodeB (8bp) ][ Linker2 (30bp) ][ BarcodeA (8bp) ][ Linker1 (30bp) ][ cDNA ]─3'
 ```
-Please see (read2 format) [https://github.com/Zhiliang-Bai/Patho-DBiT/blob/main/Sequence%20alignment/Reformat_Read2.md]
+Please see [read2 format](https://github.com/Zhiliang-Bai/Patho-DBiT/blob/main/Sequence%20alignment/Reformat_Read2.md)
+
 The tool uses **edlib** fuzzy alignment to locate the anchor sequences (Primer, Linker2, Linker1), then extracts UMI and barcodes relative to anchor positions.
 
 ## Features
